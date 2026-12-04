@@ -28,7 +28,7 @@
 
 | | |
 |---|---|
-| 🎲 **Three systems** | **Project Capella** (fantasy, mutations, magic), **Project Menkar** (demons, contracts, currencies) and **DnD 5E** based on SRD 5.1 — full sheets with calculations, dice rolls, inventory and a journal. |
+| 🎲 **Three systems** | **Project Capella** (fantasy, mutations, magic), **Project Menkar** (demons, contracts, currencies) and **5E (SRD)** based on SRD 5.1: full sheets with calculations, dice rolls, inventory and a journal. |
 | 🏰 **Campaigns** | The master runs the table: invites players, sees their sheets, applies damage, healing and items, keeps the turn order. |
 | ☁️ **Cloud or this PC — per sheet** | Founders sync characters across devices. Every sheet can live in the cloud or stay only on your computer; switch with one click. Without an account everything works offline. |
 | 🔗 **Sheet sharing** | Send a `ttg://` link that opens right in the app, or a `.ttgsheet` file. |
@@ -64,6 +64,6 @@ This repository holds **releases only**; the source code is not published here.
 
 ## 📜 Licences
 
-The DnD 5E rules are based on the System Reference Document 5.1 by Wizards of the Coast LLC, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). This work includes material taken from the System Reference Document 5.1 by Wizards of the Coast LLC, available at <https://dnd.wizards.com/resources/systems-reference-document>. TTG Universe is not affiliated with or endorsed by Wizards of the Coast.
+The 5E (SRD) rules are based on the System Reference Document 5.1 by Wizards of the Coast LLC, licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). This work includes material taken from the System Reference Document 5.1 by Wizards of the Coast LLC, available at <https://dnd.wizards.com/resources/systems-reference-document>. TTG Universe is not affiliated with or endorsed by Wizards of the Coast.
 
 <p align="center"><sub>Made with 🎲 for tabletop players · <a href="https://ttg-universe.party">ttg-universe.party</a></sub></p>
